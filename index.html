@@ -1,0 +1,454 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Marcela Lima | Studio & Personal</title>
+  <meta name="description" content="Marcela Lima — personal trainer com atendimento personalizado, studio acolhedor, avaliação física e consultoria online.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root{
+      --pink:#cf2f78;
+      --pink-dark:#a81f5d;
+      --ink:#221f23;
+      --muted:#6e6770;
+      --line:#ecdfe5;
+      --soft:#fbf5f7;
+      --card:#ffffff;
+      --shadow:0 20px 50px rgba(54,20,39,.08);
+      --radius:24px;
+      --header-h:84px;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;font:16px/1.65 Inter,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff 0%,#fff 45%,#fcf7f9 100%)}
+    img{max-width:100%;display:block}
+    a{text-decoration:none;color:inherit}
+    button,input,select,textarea{font:inherit}
+    .wrap{max-width:1180px;margin:auto;padding:0 24px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:linear-gradient(135deg,var(--pink),var(--pink-dark));color:#fff;border:0;border-radius:999px;padding:14px 24px;font-weight:700;cursor:pointer;box-shadow:0 12px 24px rgba(207,47,120,.18);transition:.2s ease}
+    .btn:hover{transform:translateY(-1px)}
+    .btn.secondary{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+    .eyebrow{display:inline-block;color:var(--pink);font-size:12px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-size:clamp(44px,6vw,80px);line-height:1.01;letter-spacing:-.06em;margin:18px 0}
+    h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--pink);font-style:italic}
+    h2{font-size:clamp(32px,4vw,52px);line-height:1.08;letter-spacing:-.045em;margin:12px 0 18px}
+    h3{font-size:22px;line-height:1.25;margin:0 0 10px}
+    p{color:var(--muted)}
+
+    header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:blur(18px);border-bottom:1px solid rgba(236,223,229,.9)}
+    nav{min-height:var(--header-h);display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{display:flex;align-items:center;gap:14px;min-width:0}
+    .brand img{width:60px;height:60px;object-fit:contain;filter:drop-shadow(0 8px 18px rgba(207,47,120,.15))}
+    .brand-text{min-width:0}
+    .brand-title{font-size:18px;font-weight:800;letter-spacing:.2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+    .brand-sub{display:block;font-size:11px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+    .nav-links{display:flex;align-items:center;gap:24px;font-size:14px;color:#4e4650}
+    .nav-links a{position:relative;font-weight:600}
+    .nav-links a:after{content:"";position:absolute;left:0;right:0;bottom:-8px;height:2px;background:var(--pink);transform:scaleX(0);transform-origin:left;transition:.2s}
+    .nav-links a:hover:after{transform:scaleX(1)}
+
+    .hero-area{position:relative;overflow:hidden;background:
+      radial-gradient(circle at top right, rgba(207,47,120,.15), transparent 28%),
+      radial-gradient(circle at 0% 50%, rgba(207,47,120,.08), transparent 26%),
+      linear-gradient(180deg,#fff 0%,#fdf8fa 100%)}
+    .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center;min-height:calc(100vh - var(--header-h));padding:44px 0 52px}
+    .hero-copy p{font-size:18px;max-width:590px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .hero-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:34px;max-width:700px}
+    .mini-card{background:rgba(255,255,255,.88);border:1px solid rgba(236,223,229,.95);padding:16px;border-radius:18px;box-shadow:var(--shadow)}
+    .mini-card strong{display:block;font-size:15px;margin-bottom:4px}
+    .hero-photo{position:relative}
+    .hero-photo .frame{position:relative;border-radius:34px;background:linear-gradient(180deg,#fbeaf1 0%,#fff 100%);padding:18px;box-shadow:var(--shadow)}
+    .hero-photo .frame img{height:620px;width:100%;object-fit:contain;object-position:center bottom;border-radius:26px;background:linear-gradient(180deg,#fff 0%,#f8eef2 100%)}
+    .floating{position:absolute;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:var(--shadow);max-width:220px}
+    .floating.top{top:18px;right:-10px}.floating.bottom{left:-12px;bottom:22px}
+    .floating b{display:block;color:var(--ink);font-size:15px;margin-bottom:4px}
+
+    .strip{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+    .strip .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:18px 24px}
+    .strip-item{display:flex;gap:12px;align-items:center;justify-content:center;color:#433a44;font-weight:700;font-size:14px}
+    .dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--pink),#ff8bc0)}
+
+    section{padding:86px 0}
+    .grid-2{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:center}
+    .about-card,.story-card,.cta-box{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+    .about-card{padding:18px}
+    .about-card img{height:520px;width:100%;object-fit:contain;object-position:center;background:linear-gradient(180deg,#fff,#f7eef2);border-radius:18px}
+    .story-card{padding:34px}
+    .highlight{display:inline-flex;gap:8px;align-items:center;padding:8px 12px;border-radius:999px;background:#fff3f8;border:1px solid #ffd5e6;color:var(--pink-dark);font-weight:700;font-size:13px}
+
+    .section-head{display:flex;justify-content:space-between;align-items:end;gap:18px;margin-bottom:26px}
+    .section-head h2{margin-bottom:0}
+    .arrows{display:flex;gap:8px}
+    .arrows button{width:44px;height:44px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);font-size:22px;cursor:pointer;box-shadow:var(--shadow)}
+    .track{display:flex;gap:18px;overflow:auto;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:#dca8c0 transparent;padding:4px 2px 14px}
+    .track::-webkit-scrollbar{height:10px}.track::-webkit-scrollbar-thumb{background:#e7bfd1;border-radius:999px}
+    .card{flex:0 0 calc((100% - 36px)/3);scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow);display:flex;flex-direction:column;min-height:260px}
+    .num{display:inline-flex;align-items:center;justify-content:center;width:max-content;padding:6px 10px;border-radius:999px;background:#fff1f7;color:var(--pink-dark);font-size:11px;font-weight:800;letter-spacing:1.8px;margin-bottom:14px}
+    .card p{margin-bottom:0}
+    .price{font-size:38px;font-weight:800;letter-spacing:-.05em;margin:6px 0 10px;color:var(--ink)}
+    .price small{display:block;font-size:13px;color:var(--muted);font-weight:600;letter-spacing:0;margin-top:4px}
+    .card .btn{margin-top:auto;padding:12px 18px;font-size:14px}
+
+    .story-visual{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+    .story-visual figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:22px;padding:12px;box-shadow:var(--shadow)}
+    .story-visual img{height:360px;width:100%;object-fit:contain;background:#f7eff3;border-radius:14px}
+    .story-visual figcaption{padding-top:10px;text-align:center;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:12px;color:var(--pink-dark)}
+
+    .studio-box{background:linear-gradient(180deg,#fff 0%,#fdf7fa 100%);border:1px solid var(--line);border-radius:32px;padding:28px;box-shadow:var(--shadow)}
+    .photo{flex:0 0 calc((100% - 18px)/2);scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:22px;padding:12px;box-shadow:var(--shadow)}
+    .photo img{width:100%;height:350px;object-fit:contain;background:#f7f1f4;border-radius:16px}
+    .photo p{margin:12px 4px 2px;font-size:14px}
+
+    .faq .card{flex-basis:calc((100% - 18px)/2);min-height:220px}
+    .faq h3{font-size:20px}
+
+    .cta-section{padding-top:24px}
+    .cta-box{padding:34px;background:linear-gradient(135deg,#251f23 0%,#4a2939 100%);color:#fff;border:none}
+    .cta-box p{color:#f2dae5}
+    .cta-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:26px;align-items:center}
+    .cta-grid img{width:100%;height:300px;object-fit:contain;background:transparent}
+
+    .contact-wrap{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+    .contact-panel{background:#fff;border:1px solid var(--line);border-radius:26px;padding:28px;box-shadow:var(--shadow)}
+    form{display:grid;gap:14px}
+    label{font-weight:700;font-size:14px;color:#413843}
+    input,select,textarea{width:100%;border:1px solid var(--line);background:#fff;padding:14px 15px;border-radius:14px;color:var(--ink)}
+    textarea{min-height:110px;resize:vertical}
+    .contact-list{display:grid;gap:14px;margin-top:22px}
+    .contact-item{display:flex;gap:12px;align-items:flex-start;padding:14px;border-radius:16px;background:#fff7fa;border:1px solid #f5d6e3}
+    .contact-item b{display:block;margin-bottom:3px}
+    footer{padding:28px 0;border-top:1px solid var(--line);color:var(--muted);font-size:13px;background:#fff}
+
+    @media (max-width:980px){
+      .hero,.grid-2,.cta-grid,.contact-wrap{grid-template-columns:1fr}
+      .hero{min-height:auto;padding-top:36px}
+      .hero-photo .frame img{height:470px}
+      .floating{position:static;margin-top:14px;max-width:none}
+      .hero-cards{grid-template-columns:1fr 1fr 1fr}
+      .strip .wrap{grid-template-columns:1fr 1fr}
+      .card{flex-basis:74%}
+      .photo{flex-basis:86%}
+      .faq .card{flex-basis:calc((100% - 18px)/2)}
+    }
+    @media (max-width:720px){
+      nav{flex-wrap:wrap;padding:10px 0}
+      .nav-links{order:3;width:100%;justify-content:space-between;gap:10px;font-size:12px}
+      .brand img{width:50px;height:50px}
+      .brand-title{font-size:16px}
+      .hero-copy p{font-size:16px}
+      .hero-cards{grid-template-columns:1fr}
+      .strip .wrap{grid-template-columns:1fr}
+      section{padding:58px 0}
+      .card{flex-basis:86%;min-height:auto}
+      .faq .card,.photo{flex-basis:90%}
+      .story-visual{grid-template-columns:1fr}
+      .story-visual img{height:280px}
+      .about-card img{height:420px}
+      .hero-photo .frame img{height:400px}
+      .wrap{padding:0 18px}
+      .actions{flex-direction:column;align-items:stretch}
+      .btn,.btn.secondary{width:100%}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="wrap">
+      <a class="brand" href="#inicio" aria-label="Marcela Lima - início">
+        <img src="p426.webp" alt="Logo Marcela Lima Personal Trainer">
+        <div class="brand-text">
+          <div class="brand-title">Marcela Lima</div>
+          <span class="brand-sub">Studio & Personal Trainer</span>
+        </div>
+      </a>
+      <div class="nav-links">
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#studio">Studio</a>
+        <a href="#valores">Valores</a>
+        <a href="#duvidas">Dúvidas</a>
+      </div>
+      <a class="btn" href="#contato">Agendar avaliação</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero-area" id="inicio">
+      <div class="wrap hero">
+        <div class="hero-copy">
+          <span class="eyebrow">Marcela Lima • Atendimento personalizado</span>
+          <h1>Disciplina, cuidado e <em>resultados reais.</em></h1>
+          <p>Aqui, o método une motivação, ciência e acompanhamento próximo para transformar rotina, corpo e autoestima com um treino pensado para a sua realidade.</p>
+          <div class="actions">
+            <a class="btn" href="#contato" data-service="Avaliação física">Quero minha avaliação</a>
+            <a class="btn secondary" href="#valores">Ver planos e valores</a>
+          </div>
+          <div class="hero-cards">
+            <div class="mini-card"><strong>Treino personalizado</strong><span>Montado conforme seu objetivo e condição física.</span></div>
+            <div class="mini-card"><strong>Studio acolhedor</strong><span>Ambiente confortável, sem julgamentos e com horário marcado.</span></div>
+            <div class="mini-card"><strong>Acompanhamento diário</strong><span>Suporte contínuo para manter constância e evolução.</span></div>
+          </div>
+        </div>
+        <div class="hero-photo">
+          <div class="frame"><img src="p164.webp" alt="Marcela Lima em foto principal"></div>
+          <div class="floating top"><b>Avaliação com desconto</b><span>Consulte as condições da oferta especial.</span></div>
+          <div class="floating bottom"><b>Seu maior projeto é você</b><span>Confiança, motivação e determinação em cada etapa.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="strip">
+      <div class="wrap">
+        <div class="strip-item"><span class="dot"></span>Atendimento presencial e online</div>
+        <div class="strip-item"><span class="dot"></span>Turmas pequenas e treino individual</div>
+        <div class="strip-item"><span class="dot"></span>Funcional, musculação e consultoria</div>
+        <div class="strip-item"><span class="dot"></span>Evolução acompanhada de perto</div>
+      </div>
+    </div>
+
+    <section id="sobre">
+      <div class="wrap grid-2">
+        <div class="about-card">
+          <img src="marcela.jpg" alt="Marcela Lima segurando barra">
+        </div>
+        <div class="story-card">
+          <span class="eyebrow">01 / Quem sou eu</span>
+          <h2>Eu também já vivi <em>esse processo.</em></h2>
+          <p>Olá! Sou Marcela — personal trainer e estudante de Bacharelado em Educação Física, com cursos voltados à saúde e musculação. Antes de me tornar profissional da área, enfrentei na pele desafios como falta de motivação, autoestima abalada e insegurança.</p>
+          <p>Com dedicação, disciplina e estudo, transformei meu corpo e minha vida. Hoje, meu propósito é ajudar outras pessoas a evoluírem com empatia, constância e acompanhamento de verdade.</p>
+          <div class="highlight">Aqui, cada treino é adaptado para a sua necessidade.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="soft" id="historia">
+      <div class="wrap grid-2">
+        <div>
+          <span class="eyebrow">02 / Minha transformação</span>
+          <h2>Uma história de disciplina e superação.</h2>
+          <p>Marcela relata que esteve no auge com 136 kg. Sua trajetória reforça o compromisso com um método humano, consistente e realista.</p>
+          <p>Se ela conseguiu transformar a própria história, hoje usa essa experiência para guiar outras pessoas com mais segurança e proximidade.</p>
+          <p class="note"><strong>Observação:</strong> resultados variam de pessoa para pessoa e dependem de vários fatores, como rotina, constância e acompanhamento adequado.</p>
+        </div>
+        <div class="story-visual">
+          <figure>
+            <img src="p452.webp" alt="Foto de antes da trajetória da Marcela">
+            <figcaption>Antes</figcaption>
+          </figure>
+          <figure>
+            <img src="p449.webp" alt="Foto atual da Marcela treinando">
+            <figcaption>Depois</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicos">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">03 / Serviços</span>
+            <h2>Atendimento pensado para <em>você.</em></h2>
+          </div>
+          <div class="arrows" data-target="services"></div>
+        </div>
+        <div class="track" id="services"></div>
+      </div>
+    </section>
+
+    <section class="soft" id="valores">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">04 / Valores</span>
+            <h2>Planos e serviços em <em>carrossel.</em></h2>
+          </div>
+          <div class="arrows" data-target="prices"></div>
+        </div>
+        <div class="track" id="prices"></div>
+        <p class="note">Valores organizados conforme o material enviado. Confirme disponibilidade, duração dos planos e eventuais ajustes. Prescrição alimentar e suplementar deve ser realizada por profissional habilitado.</p>
+      </div>
+    </section>
+
+    <section id="studio">
+      <div class="wrap studio-box">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">05 / Sobre o studio</span>
+            <h2>Mais tranquilo, mais humano, mais próximo.</h2>
+            <p>O espaço foi pensado para acolher, motivar e respeitar o tempo de cada aluno. Os treinos podem acontecer em turmas de até 4 pessoas ou individualmente, conforme o horário.</p>
+          </div>
+          <div class="arrows" data-target="studioPhotos"></div>
+        </div>
+        <div class="track" id="studioPhotos"></div>
+      </div>
+    </section>
+
+    <section class="soft">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">06 / Resultados</span>
+            <h2>Antes e depois em carrossel.</h2>
+          </div>
+          <div class="arrows" data-target="results"></div>
+        </div>
+        <div class="track" id="results"></div>
+        <p class="note">As imagens de resultados foram incluídas conforme o PDF enviado. Recomendo confirmar a autorização de uso de imagem das pessoas retratadas antes de publicar oficialmente.</p>
+      </div>
+    </section>
+
+    <section class="faq" id="duvidas">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">07 / Perguntas frequentes</span>
+            <h2>Dúvidas em formato de <em>carrossel.</em></h2>
+            <p>Organizei as perguntas em cards largos para ficarem mais bonitas e fáceis de ler.</p>
+          </div>
+          <div class="arrows" data-target="faq"></div>
+        </div>
+        <div class="track" id="faq"></div>
+      </div>
+    </section>
+
+    <section class="cta-section">
+      <div class="wrap">
+        <div class="cta-box cta-grid">
+          <div>
+            <span class="eyebrow" style="color:#ffb9d8">Seu próximo passo</span>
+            <h2>Confiança, motivação e determinação.</h2>
+            <p>Se você quer começar, recomeçar ou evoluir com mais orientação, esse pode ser o momento de dar o primeiro passo com acompanhamento profissional.</p>
+            <a class="btn" href="#contato">Quero falar com Marcela</a>
+          </div>
+          <img src="p705.webp" alt="Marcela em ambiente de treino">
+        </div>
+      </div>
+    </section>
+
+    <section id="contato">
+      <div class="wrap contact-wrap">
+        <div class="contact-panel">
+          <span class="eyebrow">08 / Contato</span>
+          <h2>Vamos conversar?</h2>
+          <p>Escolha o serviço desejado e gere uma mensagem pronta para facilitar o atendimento.</p>
+          <div class="contact-list">
+            <div class="contact-item"><div><b>Atendimento personalizado</b><span>Presencial, online, individual ou em pequenos grupos.</span></div></div>
+            <div class="contact-item"><div><b>Ambiente acolhedor</b><span>Sem comparação, sem pressão e com treino adaptado.</span></div></div>
+            <div class="contact-item"><div><b>Pronto para publicar</b><span>O site já está organizado para receber WhatsApp e Instagram quando você quiser.</span></div></div>
+          </div>
+        </div>
+        <div class="contact-panel">
+          <form id="form">
+            <label>Seu nome
+              <input id="nome" required placeholder="Digite seu nome">
+            </label>
+            <label>Serviço de interesse
+              <select id="choice"></select>
+            </label>
+            <button class="btn" type="submit">Preparar mensagem</button>
+            <textarea id="msg" hidden readonly placeholder="Sua mensagem aparecerá aqui"></textarea>
+            <button id="copy" type="button" class="btn secondary" hidden>Copiar mensagem</button>
+            <p class="note">O número de WhatsApp ainda não foi informado, então deixei a função de copiar a mensagem pronta.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">© 2026 Marcela Lima • Studio & Personal Trainer</div>
+  </footer>
+
+  <script>
+    const services=[
+      ['Treino personalizado','Treinos e planilhas ajustados conforme sua condição física, objetivo e evolução.'],
+      ['Protocolo alimentar e suplementar','Orientações do plano alimentar e suplementar. Recomenda-se confirmar o profissional habilitado responsável.'],
+      ['Funcional personalizado','Atendimento em casa, ao ar livre ou no studio, conforme sua necessidade.'],
+      ['Avaliação física completa','Análise corporal, medições, fotos e acompanhamento da evolução.'],
+      ['Acompanhamento nos aeróbicos','Suporte e orientação durante as práticas aeróbicas.'],
+      ['Acompanhamento diário','Suporte contínuo, independentemente do pacote contratado.'],
+      ['Grupo exclusivo','Dicas, motivação, treinos e conteúdos de apoio.']
+    ];
+
+    const prices=[
+      ['Protocolo alimentar e suplementar','150,00',''],
+      ['Reavaliação do protocolo','100,00',''],
+      ['Avaliação física','100,00',''],
+      ['Reavaliação física','75,00',''],
+      ['Personal','30,00','por aula'],
+      ['3x por semana','175,00','mensal'],
+      ['Livre','250,00',''],
+      ['Consultoria online','155,00',''],
+      ['Aulas individual / grupo','175,00','3x na semana'],
+      ['Protocolo + avaliação + ficha','300,00','mensuração a cada 45 dias + acompanhamento diário']
+    ];
+
+    const questions=[
+      ['As turmas são grandes?','Não. O atendimento acontece em turmas de até quatro pessoas ou de forma individual, dependendo do horário.'],
+      ['Preciso agendar horário?','Sim. Os treinos no studio acontecem com horário marcado.'],
+      ['O treino serve para quem tem limitações ou dores?','Sim. O atendimento é adaptado às necessidades da pessoa, respeitando limitações e objetivos.'],
+      ['Existe consultoria online?','Sim. A consultoria online está listada com o valor de R$ 155,00.'],
+      ['O acompanhamento diário está incluso?','Sim, conforme o material enviado, o suporte diário faz parte do atendimento.'],
+      ['Onde posso fazer o funcional?','Em casa, ao ar livre ou na sala de treino.'],
+      ['Como funciona a avaliação física?','Ela inclui medições, análise da evolução corporal e apoio para definir objetivos personalizados.'],
+      ['Posso treinar individualmente?','Sim. O treino individual depende da disponibilidade de horários.']
+    ];
+
+    const studioPhotos=[
+      ['p648.webp','Área do studio'],['p651.webp','Espaço de atendimento'],['p654.webp','Ambiente acolhedor'],['p657.webp','Estrutura para treinos']
+    ];
+
+    const results=[
+      ['p633.webp','Resultado 01'],['p636.webp','Resultado 02'],['p639.webp','Resultado 03'],['p642.webp','Resultado 04'],
+      ['p645.webp','Resultado 05'],['p689.webp','Resultado 06'],['p692.webp','Resultado 07'],['p695.webp','Resultado 08']
+    ];
+
+    const $ = (s)=>document.querySelector(s);
+    const render = {
+      services:()=>$('#services').innerHTML=services.map(([n,d],i)=>`<article class="card"><span class="num">0${i+1}</span><h3>${n}</h3><p>${d}</p></article>`).join(''),
+      prices:()=>$('#prices').innerHTML=prices.map(([n,v,extra],i)=>`<article class="card"><span class="num">PLANO ${String(i+1).padStart(2,'0')}</span><h3>${n}</h3><div class="price">R$ ${v}${extra?`<small>${extra}</small>`:''}</div><a class="btn" href="#contato" data-service="${n}">Tenho interesse</a></article>`).join(''),
+      faq:()=>$('#faq').innerHTML=questions.map(([q,a],i)=>`<article class="card"><span class="num">DÚVIDA ${String(i+1).padStart(2,'0')}</span><h3>${q}</h3><p>${a}</p></article>`).join(''),
+      studio:()=>$('#studioPhotos').innerHTML=studioPhotos.map(([src,txt])=>`<article class="photo"><img loading="lazy" src="${src}" alt="${txt}"><p>${txt}</p></article>`).join(''),
+      results:()=>$('#results').innerHTML=results.map(([src,txt])=>`<article class="photo"><img loading="lazy" src="${src}" alt="${txt}"><p>Antes e depois • ${txt}</p></article>`).join('')
+    };
+    Object.values(render).forEach(fn=>fn());
+
+    document.querySelectorAll('.arrows').forEach(a=>{
+      const t=document.getElementById(a.dataset.target);
+      [-1,1].forEach(dir=>{
+        const b=document.createElement('button');
+        b.type='button';
+        b.textContent=dir<0?'‹':'›';
+        b.setAttribute('aria-label',dir<0?'Anterior':'Próximo');
+        b.onclick=()=>t.scrollBy({left:dir*(t.clientWidth*.9),behavior:'smooth'});
+        a.append(b);
+      });
+    });
+
+    prices.forEach(([n])=>$('#choice').add(new Option(n,n)));
+    document.querySelectorAll('[data-service]').forEach(el=>el.addEventListener('click',()=>$('#choice').value=el.dataset.service));
+
+    $('#form').onsubmit=(e)=>{
+      e.preventDefault();
+      $('#msg').value=`Olá, Marcela! Meu nome é ${$('#nome').value.trim()}. Tenho interesse em ${$('#choice').value} e gostaria de receber mais informações.`;
+      $('#msg').hidden=false;
+      $('#copy').hidden=false;
+    };
+
+    $('#copy').onclick=async()=>{
+      try{
+        await navigator.clipboard.writeText($('#msg').value);
+        $('#copy').textContent='Mensagem copiada!';
+      }catch(err){
+        $('#msg').select();
+        document.execCommand('copy');
+        $('#copy').textContent='Mensagem copiada!';
+      }
+    };
+  </script>
+</body>
+</html>
