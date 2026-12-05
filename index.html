@@ -152,9 +152,19 @@
       .actions{flex-direction:column;align-items:stretch}
       .btn,.btn.secondary{width:100%}
     }
-  </style>
-</head>
-<body>
+  
+/* Identidade visual dark premium */
+:root{--pink:#ee438e;--pink-dark:#a90e55;--ink:#fff5fa;--muted:#d6bfc9;--line:#ffffff20;--soft:#21121c;--card:#261a22;--shadow:0 18px 44px #0005}
+body{background:radial-gradient(ellipse at 100% 12%,#692043 0%,transparent 30%),linear-gradient(155deg,#0e0b10 0%,#20121d 40%,#4b1434 75%,#120d13 100%);color:var(--ink);background-attachment:fixed}
+header{background:#120d14e8;border-color:var(--line)}.nav-links{color:#eadce4}.brand-sub{color:#d5aabd}.brand img{filter:drop-shadow(0 0 12px #ed438e55)}
+.hero-area{background:radial-gradient(ellipse at 90% 40%,#c2297066,transparent 65%),linear-gradient(115deg,#100d13 10%,#25101e 50%,#741a48 100%);isolation:isolate}.hero-area:before{content:'';position:absolute;inset:0;background:linear-gradient(125deg,transparent 20%,#ff85bf10 48%,transparent 75%);pointer-events:none;animation:ambient 12s ease-in-out infinite alternate;z-index:-1}@keyframes ambient{from{transform:translateX(-12%)}to{transform:translateX(12%)}}
+.hero{min-height:580px;padding-block:24px}.hero-photo .frame{background:linear-gradient(140deg,#f25a9b50,#120d15);border:1px solid #ffb9d840;padding:10px}.hero-photo .frame img{background:radial-gradient(ellipse at center,#71304b,#180e17);height:560px}.hero h1{color:#fff}.hero h1 em,h2 em{color:#ff79b4}.eyebrow{color:#ff8abd}.hero-copy p{color:#ead6e1}
+.mini-card,.floating,.card,.photo,.story-visual figure,.contact-panel,.story-card,.about-card,.studio-box{background:linear-gradient(145deg,#34212e,#1b141d);border:1px solid #fca8cc26;color:var(--ink)}.floating b,.price{color:#fff}.floating span,.mini-card span{color:#d9c2d0;font-size:14px}.floating{background:#241521ee}.strip{background:#120e16bb}.strip-item{color:#f0d6e3}.soft{background:linear-gradient(110deg,#1a1219a8,#6b1e4350)}.btn.secondary,.arrows button{background:#2b1c28;color:#fff;border-color:#f9a7cc40}.btn{transition:transform .22s,box-shadow .22s,filter .22s}.btn:hover{transform:translateY(-3px);box-shadow:0 12px 28px #ef438e45;filter:brightness(1.1)}.card,.photo{transition:transform .25s,border-color .25s}.card:hover,.photo:hover{transform:translateY(-4px);border-color:#ee438e88}.track{padding-top:10px;scrollbar-color:#d43d80 #241622}.track::-webkit-scrollbar-thumb{background:#c53d7e}.num,.highlight{background:#a8225833;border-color:#ef438e44;color:#ff9ac5}.story-visual figcaption{color:#ff90c1}.about-card img,.story-visual img,.photo img{background:#160f17}.cta-box{background:linear-gradient(115deg,#100c13,#83194d);border:1px solid #ff8bbd44}.contact-item{background:#321b2b;border-color:#ff8bbd30}.contact-item span{color:var(--muted)}label{color:#f5dce9}input,select,textarea{color:#fff;background:#171019;border-color:#ffffff30}option{background:#241522}footer{background:#100c13;color:#cbb2c1}.note{font-size:13px;color:#cbb2c1}section[id]{scroll-margin-top:100px}.track:focus-visible,.arrows button:focus-visible,a:focus-visible,button:focus-visible{outline:2px solid #ff9dcc;outline-offset:4px}.progress{position:fixed;top:0;left:0;height:3px;background:linear-gradient(90deg,#b92367,#ff8bc3);width:0;z-index:99;pointer-events:none}.reveal{opacity:0;transform:translateY(20px);transition:opacity .65s ease,transform .65s ease}.reveal.visible{opacity:1;transform:none}.backtop{position:fixed;right:22px;bottom:22px;z-index:21;width:44px;height:44px;border:1px solid #ff9dcc66;border-radius:50%;background:#311427;color:white;cursor:pointer;opacity:0;pointer-events:none;transition:.25s}.backtop.show{opacity:1;pointer-events:auto}.carousel-status{font-size:12px;color:#e6b3cd;margin-top:5px;letter-spacing:1px}.arrows button:disabled{opacity:.35;cursor:default}.hero-photo .frame{animation:arrive .8s ease both}@keyframes arrive{from{opacity:.3;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media(max-width:720px){.hero-photo .frame img{height:400px}.faq .card{flex-basis:calc((100% - 12px)/2);padding:14px;min-height:210px}.faq .track{gap:12px}.faq h3{font-size:16px}.faq p{font-size:13px}.hero{padding-block:30px}.backtop{right:14px;bottom:14px}.section-head{align-items:center}.arrows button{width:38px;height:38px}.story-card{padding:22px}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+<style>.site-footer{background:linear-gradient(115deg,#100b13 30%,#3d1230 100%);border-top:1px solid #ed65a34a;padding:38px 0 18px;color:#fff}.footer-top{display:grid;grid-template-columns:1fr 2fr;align-items:center;gap:32px}.footer-brand strong{font-size:24px;display:block;letter-spacing:-.5px}.footer-brand small,.footer-info small{display:block;color:#d8b8cc;font-size:12px}.footer-links{display:grid;grid-template-columns:1fr 1fr;gap:22px 28px}.footer-info{display:flex;align-items:center;gap:12px;min-width:0}.footer-info strong{display:block;font-size:14px;color:#fff}.footer-symbol{width:40px;height:40px;flex-shrink:0;border:1px solid #e978ad55;border-radius:12px;background:#e54c9420;color:#ff91c6;display:grid;place-items:center}.footer-symbol svg{width:20px;height:20px}.footer-bottom{border-top:1px solid #ffffff18;margin-top:28px;padding-top:16px;color:#c6a6bc;font-size:12px}@media(max-width:720px){.footer-top{grid-template-columns:1fr;gap:24px}.footer-links{gap:18px 12px}.footer-info strong{font-size:12px}.footer-symbol{width:34px;height:34px}.footer-symbol svg{width:17px;height:17px}}</style></head>
+<body><div class="progress" aria-hidden="true"></div><button class="backtop" aria-label="Voltar ao início">↑</button>
   <header>
     <nav class="wrap">
       <a class="brand" href="#inicio" aria-label="Marcela Lima - início">
@@ -264,7 +274,7 @@
         <div class="section-head">
           <div>
             <span class="eyebrow">04 / Valores</span>
-            <h2>Planos e serviços em <em>carrossel.</em></h2>
+            <h2>Escolha seu <em>próximo passo.</em></h2>
           </div>
           <div class="arrows" data-target="prices"></div>
         </div>
@@ -292,7 +302,7 @@
         <div class="section-head">
           <div>
             <span class="eyebrow">06 / Resultados</span>
-            <h2>Antes e depois em carrossel.</h2>
+            <h2>Histórias de evolução.</h2>
           </div>
           <div class="arrows" data-target="results"></div>
         </div>
@@ -306,8 +316,8 @@
         <div class="section-head">
           <div>
             <span class="eyebrow">07 / Perguntas frequentes</span>
-            <h2>Dúvidas em formato de <em>carrossel.</em></h2>
-            <p>Organizei as perguntas em cards largos para ficarem mais bonitas e fáceis de ler.</p>
+            <h2>Tudo o que você <em>precisa saber.</em></h2>
+            <p>Encontre respostas sobre os treinos e o atendimento.</p>
           </div>
           <div class="arrows" data-target="faq"></div>
         </div>
@@ -338,7 +348,7 @@
           <div class="contact-list">
             <div class="contact-item"><div><b>Atendimento personalizado</b><span>Presencial, online, individual ou em pequenos grupos.</span></div></div>
             <div class="contact-item"><div><b>Ambiente acolhedor</b><span>Sem comparação, sem pressão e com treino adaptado.</span></div></div>
-            <div class="contact-item"><div><b>Pronto para publicar</b><span>O site já está organizado para receber WhatsApp e Instagram quando você quiser.</span></div></div>
+            
           </div>
         </div>
         <div class="contact-panel">
@@ -359,9 +369,7 @@
     </section>
   </main>
 
-  <footer>
-    <div class="wrap">© 2026 Marcela Lima • Studio & Personal Trainer</div>
-  </footer>
+  <footer class="site-footer"><div class="wrap"><div class="footer-top"><div class="footer-brand"><strong>Marcela Lima</strong><small>Studio &amp; Personal Trainer</small></div><div class="footer-links"><div class="footer-info"><span class="footer-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg></span><div><strong>Instagram</strong><small>A informar</small></div></div><div class="footer-info"><span class="footer-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7l.6 3a2 2 0 0 1-.6 2.1L7.8 10a16 16 0 0 0 6.2 6.2l1.2-1.3a2 2 0 0 1 2.1-.6l3 .6a2 2 0 0 1 1.7 2z"/></svg></span><div><strong>Contato</strong><small>A informar</small></div></div><div class="footer-info"><span class="footer-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="3"/></svg></span><div><strong>Endereço</strong><small>A informar</small></div></div><div class="footer-info"><span class="footer-symbol"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l2-6h14l2 6M3 9v2a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0V9M5 14v7h14v-7M9 21v-6h6v6M3 9h18"/></svg></span><div><strong>Google Meu Negócio</strong><small>A informar</small></div></div></div></div><div class="footer-bottom">© 2026 Marcela Lima • Todos os direitos reservados.</div></div></footer>
 
   <script>
     const services=[
@@ -449,6 +457,10 @@
         $('#copy').textContent='Mensagem copiada!';
       }
     };
-  </script>
+  
+const progress=document.querySelector('.progress'),backtop=document.querySelector('.backtop');function updateScroll(){const max=document.documentElement.scrollHeight-innerHeight;progress.style.width=(max>0?100*scrollY/max:0)+'%';backtop.classList.toggle('show',scrollY>550)}window.addEventListener('scroll',updateScroll,{passive:true});updateScroll();backtop.onclick=()=>window.scrollTo({top:0,behavior:'smooth'});
+if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}}),{threshold:.07});document.querySelectorAll('main section:not(.hero-area) > .wrap').forEach(el=>{el.classList.add('reveal');observer.observe(el)});}
+document.querySelectorAll('.arrows').forEach(a=>{const t=document.getElementById(a.dataset.target),buttons=a.querySelectorAll('button');const status=document.createElement('div');status.className='carousel-status';status.setAttribute('aria-live','off');t.after(status);t.tabIndex=0;t.setAttribute('aria-label','Carrossel de conteúdo');function sync(){let items=Array.from(t.children);let first=items.findIndex(x=>x.offsetLeft-t.offsetLeft+x.offsetWidth>t.scrollLeft+5);if(first<0)first=0;let visible=items.filter(x=>x.offsetLeft-t.offsetLeft>=t.scrollLeft-8&&x.offsetLeft-t.offsetLeft<t.scrollLeft+t.clientWidth-10).length;status.textContent=`${String(first+1).padStart(2,'0')}–${String(Math.min(items.length,first+Math.max(1,visible))).padStart(2,'0')} / ${String(items.length).padStart(2,'0')}`;buttons[0].disabled=t.scrollLeft<=2;buttons[1].disabled=t.scrollLeft+t.clientWidth>=t.scrollWidth-3;}buttons.forEach((b,i)=>b.onclick=()=>{const item=t.firstElementChild;if(!item)return;const gap=parseFloat(getComputedStyle(t).gap)||0;const step=item.getBoundingClientRect().width+gap;const count=Math.max(1,Math.round(t.clientWidth/step));t.scrollBy({left:(i?1:-1)*step*count,behavior:'smooth'})});t.addEventListener('scroll',sync,{passive:true});window.addEventListener('resize',sync);sync();});
+</script>
 </body>
 </html>
