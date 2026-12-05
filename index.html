@@ -102,6 +102,15 @@
     .photo img{width:100%;height:350px;object-fit:contain;background:#f7f1f4;border-radius:16px}
     .photo p{margin:12px 4px 2px;font-size:14px}
 
+    .studio-feature{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center;margin:10px 0 28px}
+    .studio-copy{background:linear-gradient(145deg,#2c1a28,#160f18);border:1px solid #fca8cc26;border-radius:26px;padding:26px;box-shadow:var(--shadow)}
+    .studio-copy p:last-child{margin-bottom:0}
+    .studio-scene{position:relative;background:linear-gradient(145deg,#2b1827,#140d15);border:1px solid #fca8cc33;border-radius:26px;padding:12px;box-shadow:var(--shadow);overflow:hidden}
+    .studio-scene img{width:100%;height:430px;object-fit:cover;border-radius:18px}
+    .scene-badge{position:absolute;left:24px;bottom:24px;background:rgba(24,14,23,.82);border:1px solid #ff93c755;color:#fff;padding:12px 14px;border-radius:16px;backdrop-filter:blur(8px)}
+    .scene-badge strong{display:block;font-size:15px;margin-bottom:2px}
+    @media(max-width:900px){.studio-feature{grid-template-columns:1fr}.studio-scene img{height:360px}}
+
     .faq .card{flex-basis:calc((100% - 18px)/2);min-height:220px}
     .faq h3{font-size:20px}
 
@@ -292,6 +301,18 @@ header{background:#120d14e8;border-color:var(--line)}.nav-links{color:#eadce4}.b
             <p>O espaço foi pensado para acolher, motivar e respeitar o tempo de cada aluno. Os treinos podem acontecer em turmas de até 4 pessoas ou individualmente, conforme o horário.</p>
           </div>
           <div class="arrows" data-target="studioPhotos"></div>
+        </div>
+        <div class="studio-feature reveal">
+          <div class="studio-copy">
+            <span class="eyebrow">Marcela no studio</span>
+            <h3>Um atendimento próximo, em um ambiente acolhedor.</h3>
+            <p>Coloquei a foto da Marcela integrada visualmente ao studio para destacar melhor a proposta do espaço e deixar essa parte do site mais viva e personalizada.</p>
+            <p>A ideia é transmitir a sensação de recepção, cuidado e treino com acompanhamento de perto.</p>
+          </div>
+          <div class="studio-scene">
+            <img src="studio-marcela.png" alt="Marcela integrada visualmente ao studio">
+            <div class="scene-badge"><strong>Studio Marcela Lima</strong><span>Ambiente acolhedor e atendimento personalizado</span></div>
+          </div>
         </div>
         <div class="track" id="studioPhotos"></div>
       </div>
